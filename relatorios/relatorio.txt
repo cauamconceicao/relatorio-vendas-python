@@ -1,0 +1,12 @@
+=== RELATÓRIO DE VENDAS ===
+
+Bateram a meta:
+ - Carlos: 42 vendas (meta: 40)
+ - Bruno: 50 vendas (meta: 45)
+ - Pedro: 60 vendas (meta: 55)
+
+Não bateram a meta:
+ - Ana: 35 vendas (meta: 40)
+ - Julia: 28 vendas (meta: 30)
+
+Relatório enviado para: Leanne Graham
